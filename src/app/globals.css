@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+/* Brand tokens. Defaults below; the root layout overrides them from Website Appearance settings. */
+:root {
+  --af-bg: #101010;
+  --af-surface: #1c1c1c;
+  --af-fg: #f5f5f5;
+  --af-muted: #a0a0a0;
+  --af-accent: #d4ff00;
+  --af-line: color-mix(in srgb, var(--af-fg) 12%, transparent);
+  --af-display: var(--font-space-grotesk), system-ui, sans-serif;
+  --af-body: var(--font-inter), system-ui, sans-serif;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--af-bg);
+  --color-surface: var(--af-surface);
+  --color-fg: var(--af-fg);
+  --color-muted: var(--af-muted);
+  --color-accent: var(--af-accent);
+  --color-line: var(--af-line);
+  --font-display: var(--af-display);
+  --font-sans: var(--af-body);
+}
+
+html {
+  background: var(--af-bg);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--af-bg);
+  color: var(--af-fg);
+  font-family: var(--af-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--af-accent);
+  color: #101010;
+}
+
+:focus-visible {
+  outline: 2px solid var(--af-accent);
+  outline-offset: 2px;
+}
+
+/* Editorial type scale */
+.display-xl {
+  font-family: var(--af-display);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 0.86;
+  font-size: clamp(3.25rem, 11vw, 11rem);
+  text-transform: uppercase;
+}
+.display-lg {
+  font-family: var(--af-display);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 0.92;
+  font-size: clamp(2.5rem, 6.5vw, 6.5rem);
+}
+.display-md {
+  font-family: var(--af-display);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1;
+  font-size: clamp(1.75rem, 3.4vw, 3rem);
+}
+.eyebrow {
+  font-family: var(--af-display);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--af-muted);
+}
+.af-logo {
+  font-family: var(--af-display);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  line-height: 1;
+}
+.af-logo .dot {
+  color: var(--af-accent);
+}
+
+.prose-af p {
+  margin: 0 0 1.1em;
+  line-height: 1.7;
+  color: color-mix(in srgb, var(--af-fg) 82%, transparent);
+}
+.prose-af h2 {
+  font-family: var(--af-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 2em 0 0.6em;
+}
+
+/* Motion: subtle, and off for people who ask for less */
+@keyframes af-fade-up {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes af-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.animate-fade-up { animation: af-fade-up 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.animate-fade { animation: af-fade 0.5s ease both; }
+.af-img { transition: opacity 0.5s ease, transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.af-img[data-loaded="false"] { opacity: 0; }
+.group:hover .af-zoom { transform: scale(1.03); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Hide scrollbar on horizontal strips but keep them scrollable */
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Admin surface is denser and uses the body font */
+.admin-scope {
+  --af-line: color-mix(in srgb, var(--af-fg) 10%, transparent);
+}

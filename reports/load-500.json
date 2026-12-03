@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-03T10:28:25.458Z",
+  "count": 500,
+  "concurrency": 6,
+  "totalMB": 19.8,
+  "seconds": 61.3,
+  "photosPerSecond": 8.16,
+  "done": 500,
+  "failed": 0,
+  "failures": [],
+  "dbReady": 500,
+  "eventPhotoCount": 500,
+  "batch": {
+    "processed": 500,
+    "failed": 0,
+    "duplicates": 0,
+    "status": "completed"
+  },
+  "variants": 2500,
+  "perFileMs": {
+    "p50": 728,
+    "p95": 805,
+    "max": 1275
+  },
+  "duplicateCheck": {
+    "reuploaded": 50,
+    "detected": 50
+  },
+  "gps": {
+    "originalHadGps": true,
+    "variantGpsStripped": true
+  },
+  "pass": true
+}

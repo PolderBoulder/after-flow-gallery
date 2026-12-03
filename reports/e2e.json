@@ -1,0 +1,2017 @@
+{
+  "config": {
+    "argv": [
+      "/Users/adrigroenendaal/.local/node/bin/node",
+      "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/node_modules/.bin/playwright",
+      "test"
+    ],
+    "configFile": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/playwright.config.ts",
+    "rootDir": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "setup",
+        "name": "setup",
+        "testDir": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/auth\\.setup\\.ts/"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "desktop",
+        "name": "desktop",
+        "testDir": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e",
+        "testIgnore": [
+          "/mobile\\.spec\\.ts/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "mobile",
+        "name": "mobile",
+        "testDir": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/mobile\\.spec\\.ts/"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "setup",
+        "testDir": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e",
+        "snapshotDir": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 90000,
+        "use": {
+          "baseURL": "http://localhost:3000",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "setup"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "desktop",
+        "testDir": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e",
+        "snapshotDir": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e",
+        "testIgnore": {},
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 90000,
+        "use": {
+          "baseURL": "http://localhost:3000",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [
+          "setup"
+        ],
+        "ignoreSnapshots": false,
+        "__projectId": "desktop"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "mobile",
+        "testDir": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e",
+        "snapshotDir": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 90000,
+        "use": {
+          "baseURL": "http://localhost:3000",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "screen": {
+            "width": 412,
+            "height": 915
+          },
+          "deviceScaleFactor": 2.625,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [
+          "setup"
+        ],
+        "ignoreSnapshots": false,
+        "__projectId": "mobile"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/e2e.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run start",
+      "url": "http://localhost:3000",
+      "reuseExistingServer": true,
+      "timeout": 120000
+    }
+  },
+  "suites": [
+    {
+      "title": "auth.setup.ts",
+      "file": "auth.setup.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "remove leftovers from earlier e2e runs",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "setup",
+              "projectName": "setup",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 131,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:40:35.571Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "17e3fe6f4d9d8bd79c6b-ed06a958892c0ae0e7b0",
+          "file": "auth.setup.ts",
+          "line": 5,
+          "column": 1
+        },
+        {
+          "title": "owner can sign in (real Supabase Auth)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "setup",
+              "projectName": "setup",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1869,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:40:35.722Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "17e3fe6f4d9d8bd79c6b-fea3aba90417c842315f",
+          "file": "auth.setup.ts",
+          "line": 9,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "acceptance.spec.ts",
+      "file": "acceptance.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "AT-10: failed uploads can be retried",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/acceptance.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2644,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:40:38.169Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/acceptance.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6bf654160f377cf56a60-59651881e0f8b3855646",
+          "file": "acceptance.spec.ts",
+          "line": 26,
+          "column": 1
+        },
+        {
+          "title": "AT-26: upload interruption (network drop) is handled and recoverable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/acceptance.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11359,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:40:40.919Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/acceptance.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6bf654160f377cf56a60-04a8affe13b7fbfdd9fc",
+          "file": "acceptance.spec.ts",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "AT-13 + AT-25: photos added to a live event appear without redeploy; large galleries paginate",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/acceptance.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5683,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:40:52.284Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/acceptance.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6bf654160f377cf56a60-aba5a00f29d8773119ff",
+          "file": "acceptance.spec.ts",
+          "line": 62,
+          "column": 1
+        },
+        {
+          "title": "AT-14 + AT-21: unpublished photos are inaccessible; deleted photos disappear",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/acceptance.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1161,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:40:57.972Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/acceptance.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6bf654160f377cf56a60-016cd242f1108870ea88",
+          "file": "acceptance.spec.ts",
+          "line": 82,
+          "column": 1
+        },
+        {
+          "title": "AT-19: visitors can share a gallery (copy link, WhatsApp, email, QR, OG)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/acceptance.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 408,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:40:59.141Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/acceptance.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6bf654160f377cf56a60-4ecb687a7a57ef20a771",
+          "file": "acceptance.spec.ts",
+          "line": 108,
+          "column": 1
+        },
+        {
+          "title": "AT-23: data persists across refresh, sign-out and sign-in",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/acceptance.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2799,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:40:59.564Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/acceptance.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6bf654160f377cf56a60-7f282adf12a295c4124f",
+          "file": "acceptance.spec.ts",
+          "line": 125,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "admin-workflow.spec.ts",
+      "file": "admin-workflow.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "create event → album (CMS, no redeploy)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/admin-workflow.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 378,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:41:02.378Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/admin-workflow.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "93e90d6a018238a0cca4-f5b24042b9a5d23e3cf5",
+          "file": "admin-workflow.spec.ts",
+          "line": 12,
+          "column": 1
+        },
+        {
+          "title": "draft event is not reachable publicly",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/admin-workflow.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 126,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:41:02.763Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/admin-workflow.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "93e90d6a018238a0cca4-618ce4ba6bd0ea6b5377",
+          "file": "admin-workflow.spec.ts",
+          "line": 27,
+          "column": 1
+        },
+        {
+          "title": "bulk upload through the UI: processing + duplicate detection",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/admin-workflow.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4097,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:41:02.899Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/admin-workflow.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "93e90d6a018238a0cca4-099f15697a74d2bac0cf",
+          "file": "admin-workflow.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "publish → visible on the public site with working viewer + per-photo URL",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/admin-workflow.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 775,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:41:07.010Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/admin-workflow.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "93e90d6a018238a0cca4-6c9f3bce963f0a59a665",
+          "file": "admin-workflow.spec.ts",
+          "line": 59,
+          "column": 1
+        },
+        {
+          "title": "downloads are enforced server-side",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/admin-workflow.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 698,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:41:07.795Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/admin-workflow.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "93e90d6a018238a0cca4-ae60016f5d8bf61dbaec",
+          "file": "admin-workflow.spec.ts",
+          "line": 89,
+          "column": 1
+        },
+        {
+          "title": "password-protected gallery",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/admin-workflow.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 804,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:41:08.506Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/admin-workflow.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "93e90d6a018238a0cca4-7297c7823f01c24d5d24",
+          "file": "admin-workflow.spec.ts",
+          "line": 114,
+          "column": 1
+        },
+        {
+          "title": "private event requires sign-in; unlisted is hidden from overview",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/admin-workflow.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 571,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:41:09.321Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/admin-workflow.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "93e90d6a018238a0cca4-5dc096a70df62efb2a19",
+          "file": "admin-workflow.spec.ts",
+          "line": 140,
+          "column": 1
+        },
+        {
+          "title": "appearance changes go live and persist",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/admin-workflow.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 581,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:41:09.903Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/admin-workflow.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "93e90d6a018238a0cca4-ea245773b0e269f27225",
+          "file": "admin-workflow.spec.ts",
+          "line": 157,
+          "column": 1
+        },
+        {
+          "title": "delete event → gone publicly, photos in trash",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/admin-workflow.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 406,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:41:10.497Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/admin-workflow.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "93e90d6a018238a0cca4-339c035ae33b7dc3fbc6",
+          "file": "admin-workflow.spec.ts",
+          "line": 175,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "roles-and-forms.spec.ts",
+      "file": "roles-and-forms.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "photographer: no settings access; uploads only to assigned events",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/roles-and-forms.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1640,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:41:10.924Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/roles-and-forms.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "605472b173a22fc34921-fb34d23335ad38b35399",
+          "file": "roles-and-forms.spec.ts",
+          "line": 31,
+          "column": 1
+        },
+        {
+          "title": "viewer: private gallery only with a grant; never the CMS",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/roles-and-forms.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1547,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:41:12.660Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/roles-and-forms.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "605472b173a22fc34921-d365dbc6fb72007aa767",
+          "file": "roles-and-forms.spec.ts",
+          "line": 58,
+          "column": 1
+        },
+        {
+          "title": "contact form and photo-removal request are stored (with spam honeypot)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/roles-and-forms.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1288,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:41:14.222Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/roles-and-forms.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "605472b173a22fc34921-122f5e1d8ad09307c8a4",
+          "file": "roles-and-forms.spec.ts",
+          "line": 87,
+          "column": 1
+        },
+        {
+          "title": "language switch to Dutch persists",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/roles-and-forms.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 238,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:41:15.524Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/roles-and-forms.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "605472b173a22fc34921-9ae79101450ea63ae8f9",
+          "file": "roles-and-forms.spec.ts",
+          "line": 121,
+          "column": 1
+        },
+        {
+          "title": "cookieless analytics are recorded (no IP stored)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/roles-and-forms.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 241,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:41:15.777Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/roles-and-forms.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "605472b173a22fc34921-162d1c3383042105d94f",
+          "file": "roles-and-forms.spec.ts",
+          "line": 130,
+          "column": 1
+        },
+        {
+          "title": "retention cron runs with the secret",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/roles-and-forms.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 20,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:41:16.033Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/roles-and-forms.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "605472b173a22fc34921-bbb1418f4eca86d84df1",
+          "file": "roles-and-forms.spec.ts",
+          "line": 141,
+          "column": 1
+        }
+      ],
+      "suites": [
+        {
+          "title": "admin smoke",
+          "file": "roles-and-forms.spec.ts",
+          "line": 147,
+          "column": 6,
+          "specs": [
+            {
+              "title": "every CMS page renders without errors",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/roles-and-forms.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1703,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T10:41:16.080Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "/Users/adrigroenendaal/Library/CloudStorage/OneDrive-LimolamsB.v/2027_CLAUDE/FLOW_WEBSITE/after-flow-gallery/tests/e2e/roles-and-forms.spec.ts",
+                            "line": 0,
+                            "column": 0
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "605472b173a22fc34921-20ab242d2d4989f6447f",
+              "file": "roles-and-forms.spec.ts",
+              "line": 149,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "security.spec.ts",
+      "file": "security.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "RLS and storage permissions",
+          "file": "security.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "anon cannot read draft events or their photos",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T10:41:17.843Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a7e9410bcc1ef00e9656-83011fbe528b288a6443",
+              "file": "security.spec.ts",
+              "line": 22,
+              "column": 3
+            },
+            {
+              "title": "anon cannot read secrets, audit logs, messages, removal requests, analytics",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T10:41:17.989Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a7e9410bcc1ef00e9656-6dd34c8c2791c1fe11f1",
+              "file": "security.spec.ts",
+              "line": 27,
+              "column": 3
+            },
+            {
+              "title": "anon cannot write content",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T10:41:18.019Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a7e9410bcc1ef00e9656-50903686def0809f1ebd",
+              "file": "security.spec.ts",
+              "line": 34,
+              "column": 3
+            },
+            {
+              "title": "private buckets cannot be read or listed anonymously",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T10:41:18.045Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a7e9410bcc1ef00e9656-bafdb93fa82a6bc966d3",
+              "file": "security.spec.ts",
+              "line": 43,
+              "column": 3
+            },
+            {
+              "title": "RPCs reserved for staff refuse anon",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T10:41:18.075Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a7e9410bcc1ef00e9656-7a3ba4dd122e399a6e1a",
+              "file": "security.spec.ts",
+              "line": 53,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "API hardening",
+          "file": "security.spec.ts",
+          "line": 59,
+          "column": 6,
+          "specs": [
+            {
+              "title": "upload + admin endpoints require a staff session",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T10:41:18.123Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a7e9410bcc1ef00e9656-543819c36b90a604d0b5",
+              "file": "security.spec.ts",
+              "line": 60,
+              "column": 3
+            },
+            {
+              "title": "cron requires the secret",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T10:41:18.152Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a7e9410bcc1ef00e9656-db3bdc6551a23a08e688",
+              "file": "security.spec.ts",
+              "line": 66,
+              "column": 3
+            },
+            {
+              "title": "cross-origin POST is rejected",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T10:41:18.176Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a7e9410bcc1ef00e9656-8e2f64410297dfd507f7",
+              "file": "security.spec.ts",
+              "line": 70,
+              "column": 3
+            },
+            {
+              "title": "unlock is rate limited",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 60,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T10:41:18.196Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a7e9410bcc1ef00e9656-d175de0df4caee37471d",
+              "file": "security.spec.ts",
+              "line": 74,
+              "column": 3
+            },
+            {
+              "title": "security headers are set",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 46,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T10:41:18.272Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a7e9410bcc1ef00e9656-6a9f1d41cd3a0ab94364",
+              "file": "security.spec.ts",
+              "line": 80,
+              "column": 3
+            },
+            {
+              "title": "secret key never reaches the browser bundle",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 223,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T10:41:18.333Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a7e9410bcc1ef00e9656-87138b13a59d22562080",
+              "file": "security.spec.ts",
+              "line": 87,
+              "column": 3
+            },
+            {
+              "title": "admin pages redirect anonymous visitors to login",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 133,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-03T10:41:18.574Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a7e9410bcc1ef00e9656-12af22b049c954184cda",
+              "file": "security.spec.ts",
+              "line": 96,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "mobile.spec.ts",
+      "file": "mobile.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "mobile: swipe through the viewer",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 555,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:41:19.152Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e79c838550b25e92508e-7b9cf469b025fc95d44e",
+          "file": "mobile.spec.ts",
+          "line": 4,
+          "column": 1
+        },
+        {
+          "title": "mobile: menu and pages render without horizontal overflow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 517,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:41:19.831Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e79c838550b25e92508e-954bb8a0702b556bfba7",
+          "file": "mobile.spec.ts",
+          "line": 21,
+          "column": 1
+        },
+        {
+          "title": "slideshow layout: one photo at a time, navigable, opens fullscreen",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 807,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T10:41:20.353Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e79c838550b25e92508e-be15a8fc0abf4261e7d2",
+          "file": "mobile.spec.ts",
+          "line": 29,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-03T10:40:35.122Z",
+    "duration": 46083.909,
+    "expected": 39,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
